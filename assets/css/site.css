@@ -224,3 +224,4 @@ em.hl { font-style: italic; color: var(--accent-dark); }
 .bar { display: block; height: 12px; border-radius: 6px; background: linear-gradient(90deg, var(--accent) var(--w), var(--paper-2) var(--w)); }
 .bar-n { font-family: var(--serif); color: var(--accent-dark); text-align: right; }
 @media (max-width: 600px) { .bars li { grid-template-columns: 1fr 2.5ch; } .bar { grid-column: 1 / -1; grid-row: 2; } }
+.portrait:last-child { margin-bottom: 0; }
