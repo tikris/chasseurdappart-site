@@ -217,3 +217,10 @@ em.hl { font-style: italic; color: var(--accent-dark); }
 .nav-social { display: inline-flex; color: var(--ink); padding: 6px; border-radius: 50%; }
 .nav-social:hover { color: var(--accent-dark); background: var(--paper-2); }
 @media (max-width: 960px) { .nav-social { align-self: flex-start; } }
+
+/* Répartition des achats (barres horizontales, sans JavaScript) */
+.bars { list-style: none; padding: 0; margin: 1.2em 0; display: grid; gap: 8px; }
+.bars li { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) 2.5ch; align-items: center; gap: 12px; font-size: .95rem; }
+.bar { display: block; height: 12px; border-radius: 6px; background: linear-gradient(90deg, var(--accent) var(--w), var(--paper-2) var(--w)); }
+.bar-n { font-family: var(--serif); color: var(--accent-dark); text-align: right; }
+@media (max-width: 600px) { .bars li { grid-template-columns: 1fr 2.5ch; } .bar { grid-column: 1 / -1; grid-row: 2; } }
