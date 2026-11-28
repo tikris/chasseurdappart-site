@@ -1,0 +1,84 @@
+# chasseurdappart.paris : hébergement web OVH (Apache)
+# Publié avec le site (branche "production", récupérée par « Associer Git »).
+
+Options -Indexes
+
+AddDefaultCharset utf-8
+AddCharset utf-8 .css .js .txt .xml .svg
+AddType font/woff2 .woff2
+AddType image/webp .webp
+
+ErrorDocument 404 /404.html
+
+# Dépôt .git créé par OVH et tout autre fichier caché : 404, sauf /.well-known/.
+# mod_alias : fonctionne même si mod_rewrite ne se charge pas.
+RedirectMatch 404 "/\.(?!well-known/)"
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # 0. Fichiers cachés, seconde barrière (même règle, autre module)
+  RewriteRule (^|/)\.(?!well-known/) - [R=404,L]
+
+  # 1. Adresse unique https://chasseurdappart.paris, en une seule redirection :
+  #    HTTP vers HTTPS, et www (ou tout autre nom) vers le nom sans www.
+  #    La validation Let's Encrypt n'est pas redirigée.
+  #    Si une boucle apparaît, remplacer la première condition par :
+  #    RewriteCond %{HTTP:X-Forwarded-Proto} !https [OR]
+  RewriteCond %{SERVER_PORT} =80 [OR]
+  RewriteCond %{HTTP_HOST} !^chasseurdappart\.paris$ [NC]
+  RewriteCond %{REQUEST_URI} !^/\.well-known/acme-challenge/
+  RewriteRule ^ https://chasseurdappart.paris%{REQUEST_URI} [R=301,L,NE]
+
+  # 2. /index.html et /dossier/index.html vers l'adresse sans index.html.
+  #    THE_REQUEST = ce que le visiteur a réellement demandé : pas de boucle
+  #    avec la recherche interne de index.html par Apache.
+  RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?] [NC]
+  RewriteRule ^ https://chasseurdappart.paris/%1 [R=301,L,NE]
+
+  # 3. Anciennes adresses
+  RewriteRule ^why-choose-a-flat-hunter(\.html)?/?$ https://chasseurdappart.paris/en/ [R=301,L]
+  RewriteRule ^pourquoi-avoir-recours-a-un-chasseur-immobilier\.html$ https://chasseurdappart.paris/pourquoi-avoir-recours-a-un-chasseur-immobilier/ [R=301,L]
+
+  # 4. Barre finale pour les dossiers, directement en HTTPS
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^(.+[^/])$ https://chasseurdappart.paris/$1/ [R=301,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  # HSTS : à décommenter seulement quand https://chasseurdappart.paris ET
+  # https://www.chasseurdappart.paris fonctionnent sans alerte.
+  # Paliers : 300 (semaine 1), 86400 (semaine 2), puis 31536000.
+  # Header always set Strict-Transport-Security "max-age=300"
+
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "accelerometer=(), browsing-topics=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()"
+  Header always set Cross-Origin-Opener-Policy "same-origin"
+  Header always unset X-Powered-By
+  Header unset X-Powered-By
+
+  # Pages HTML : même CSP que la balise <meta> de src/layout.html, plus l'anti-cadre.
+  <FilesMatch "\.html$">
+    Header always set Content-Security-Policy "default-src 'self'; script-src 'self' https://*.googletagmanager.com; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests; frame-ancestors 'none'"
+  </FilesMatch>
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html "access plus 0 seconds"
+  # CSS et JS : adresses versionnées (?v=...), à changer à chaque modification
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType text/javascript "access plus 1 year"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/webp "access plus 1 month"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/svg+xml "access plus 1 month"
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/xml application/javascript text/javascript image/svg+xml
+</IfModule>
