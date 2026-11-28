@@ -6,7 +6,7 @@ Faits clés :
 - Honoraires TTC, payés à l'acte uniquement : 7 900 € jusqu'à 250 000 € ; 3,15 % de 250 001 € à 1 200 000 € ; 2,65 % de 1 200 001 € à 1 800 000 € ; 2,5 % au-delà (grille du réseau Mon Chasseur Immo, calculée sur le prix d'achat frais d'agence inclus) ; bonus de négociation de 10 % de l'économie obtenue.
 - Services : définition du projet, recherche sur portails, agences et réseau off-market, pré-visites, visites en personne ou en visio, négociation, analyse des diagnostics et PV d'assemblée générale, mise en relation avec courtiers, notaires et artisans, suivi jusqu'à l'acte authentique.
 - Membre du réseau national Mon Chasseur Immo : https://www.monchasseurimmo.com/chasseurs-immobiliers/victory-orset
-- Langues : français, anglais (appels, visites en visio et comptes rendus possibles en anglais).
+- Langues : trilingue français, anglais, espagnol (appels, visites en visio et comptes rendus dans les trois langues). Pages en anglais (/en/) et en espagnol (/es/).
 - Contact : +33 6 22 02 52 72 · vorset@monchasseurimmo.com · prise de rendez-vous : https://calendly.com/victory-chasseurdappart/echange-sur-votre-projet-immobilier
 - Avis Google : https://maps.google.com/?cid=105614796752437231
 
@@ -26,3 +26,40 @@ Faits clés :
 
 ## English
 - [Paris property finder for expats](https://chasseurdappart.paris/en/)
+
+## Guides in English (international buyers)
+- [All guides](https://chasseurdappart.paris/en/guides/)
+- [Buying an apartment in Paris remotely: video viewings, power of attorney, e-signature](https://chasseurdappart.paris/en/guides/buying-in-paris-remotely/)
+- [Buying property in Paris as a foreigner: the process, step by step](https://chasseurdappart.paris/en/guides/buying-property-in-france-as-a-foreigner/)
+- [Copropriété explained: service charges, general-meeting minutes and works in Paris buildings](https://chasseurdappart.paris/en/guides/copropriete-explained/)
+- [The real cost of buying an apartment in Paris (notary fees, agency fees, worked examples)](https://chasseurdappart.paris/en/guides/cost-of-buying-an-apartment-in-paris/)
+- [DPE energy rating and property diagnostics in Paris: what buyers must check](https://chasseurdappart.paris/en/guides/dpe-and-property-diagnostics/)
+- [French mortgages for non-residents and expats: what banks ask in 2026](https://chasseurdappart.paris/en/guides/french-mortgage-non-resident/)
+- [The French notaire explained for US and UK buyers (escrow, title, fees)](https://chasseurdappart.paris/en/guides/french-notaire-explained/)
+- [Buying just outside Paris: Vincennes, Saint-Mandé, Montreuil, Saint-Ouen and Clichy](https://chasseurdappart.paris/en/guides/inner-suburbs-near-paris/)
+- [Making an offer on a Paris apartment: how sellers choose, and how to win from abroad](https://chasseurdappart.paris/en/guides/making-an-offer-in-paris/)
+- [Whose name on the deed? Ownership structures and French inheritance rules for foreign buyers](https://chasseurdappart.paris/en/guides/ownership-and-inheritance/)
+- [Paris apartment types explained: haussmannian, étage noble, maid's rooms, caretakers](https://chasseurdappart.paris/en/guides/paris-apartment-types/)
+- [Paris arrondissements explained for buyers: character, housing and who each area suits](https://chasseurdappart.paris/en/guides/paris-arrondissements-explained/)
+- [Buying a pied-à-terre in Paris: Airbnb rules, second-home taxes and what's allowed (2026)](https://chasseurdappart.paris/en/guides/pied-a-terre-and-short-term-rentals/)
+- [Renting out your Paris apartment: rent control, leases and energy rules (2026)](https://chasseurdappart.paris/en/guides/renting-out-your-paris-apartment/)
+- [Schools in Paris for international families: public catchment areas, international sections, bilingual schools](https://chasseurdappart.paris/en/guides/schools-for-international-families/)
+- [French property taxes for non-residents: rental income, IFI wealth tax, capital gains (2026)](https://chasseurdappart.paris/en/guides/taxes-for-non-residents/)
+- [Transferring money to France to buy property: proof of funds, timing, currency](https://chasseurdappart.paris/en/guides/transferring-money-to-france/)
+- [Buying in Paris as an American: FATCA, French bank accounts, US tax and visa points](https://chasseurdappart.paris/en/guides/us-buyers-taxes-and-banking/)
+
+## Guías en español (compradores extranjeros)
+- [Página en español](https://chasseurdappart.paris/es/)
+- [Todas las guías](https://chasseurdappart.paris/es/guias/)
+- [Alquilar su apartamento en París: control de alquileres, contratos y alquiler turístico (2026)](https://chasseurdappart.paris/es/guias/alquilar-su-apartamento-en-paris/)
+- [Colegios en París para familias internacionales: escuela pública por dirección, secciones en español y colegios bilingües](https://chasseurdappart.paris/es/guias/colegios-internacionales-en-paris/)
+- [Comprar un apartamento en París a distancia: visitas por video, poder notarial y firma electrónica](https://chasseurdappart.paris/es/guias/comprar-en-paris-a-distancia/)
+- [Comprar una vivienda en París siendo extranjero: el proceso paso a paso](https://chasseurdappart.paris/es/guias/comprar-vivienda-en-francia-siendo-extranjero/)
+- [Copropiedad y diagnósticos en París: actas, gastos comunes, obras y calificación energética (DPE)](https://chasseurdappart.paris/es/guias/copropiedad-y-diagnosticos/)
+- [Cuánto cuesta comprar un apartamento en París: gastos de notario, inmobiliaria y ejemplos](https://chasseurdappart.paris/es/guias/cuanto-cuesta-comprar-en-paris/)
+- [Los distritos de París y sus edificios: guía para compradores extranjeros](https://chasseurdappart.paris/es/guias/distritos-y-edificios-de-paris/)
+- [Hipoteca en Francia para no residentes: qué piden los bancos franceses en 2026](https://chasseurdappart.paris/es/guias/hipoteca-en-francia-para-no-residentes/)
+- [Impuestos en Francia para propietarios no residentes: alquileres, IFI y plusvalías (2026)](https://chasseurdappart.paris/es/guias/impuestos-para-no-residentes/)
+- [El notario francés explicado: diferencias con el notario o escribano de su país](https://chasseurdappart.paris/es/guias/notario-frances/)
+- [¿A nombre de quién comprar en París? Titularidad, régimen matrimonial y herencia en Francia](https://chasseurdappart.paris/es/guias/titularidad-y-herencia/)
+- [Transferir fondos a Francia para comprar en París: origen del dinero, plazos y tipo de cambio](https://chasseurdappart.paris/es/guias/transferir-fondos-a-francia/)
