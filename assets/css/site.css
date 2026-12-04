@@ -225,3 +225,23 @@ em.hl { font-style: italic; color: var(--accent-dark); }
 .bar-n { font-family: var(--serif); color: var(--accent-dark); text-align: right; }
 @media (max-width: 600px) { .bars li { grid-template-columns: 1fr 2.5ch; } .bar { grid-column: 1 / -1; grid-row: 2; } }
 .portrait:last-child { margin-bottom: 0; }
+
+/* Carte des biens trouvés */
+.results-map-figure { margin: 1.4em 0; }
+.results-map-summary { margin-bottom: .2em; }
+.results-map { display:block; width:100%; height:auto; overflow:visible; }
+.results-map .district { stroke:var(--white); stroke-width:1.55; stroke-linejoin:round; }
+.results-map .v0, .results-map-legend .v0 { fill:var(--paper-2); background:var(--paper-2); }
+.results-map .v1, .results-map-legend .v1 { fill:color-mix(in srgb,var(--accent) 23%,var(--white)); background:color-mix(in srgb,var(--accent) 23%,var(--white)); }
+.results-map .v2, .results-map-legend .v2 { fill:color-mix(in srgb,var(--accent) 42%,var(--white)); background:color-mix(in srgb,var(--accent) 42%,var(--white)); }
+.results-map .v3, .results-map-legend .v3 { fill:color-mix(in srgb,var(--accent) 65%,var(--white)); background:color-mix(in srgb,var(--accent) 65%,var(--white)); }
+.results-map .v4, .results-map-legend .v4 { fill:color-mix(in srgb,var(--accent) 92%,var(--white)); background:color-mix(in srgb,var(--accent) 92%,var(--white)); }
+.results-map .map-label { fill:var(--ink); text-anchor:middle; paint-order:stroke; stroke:var(--white); stroke-width:2.7px; stroke-linejoin:round; font-weight:500; }
+.results-map .district-num { font-size:17px; }
+.results-map .count-disc { fill:var(--ink); stroke:none; }
+.results-map .count { font-size:20px; fill:var(--white); stroke:none; dominant-baseline:central; }
+.results-map-legend { display:flex; flex-wrap:wrap; gap:8px 12px; align-items:center; }
+.results-map-legend .swatch { display:inline-block; width:15px; height:15px; border-radius:3px; vertical-align:middle; margin-right:5px; }
+.results-map-example { display:inline-flex; align-items:center; justify-content:center; width:24px; height:24px; border-radius:50%; background:var(--ink); color:var(--white); font-weight:500; }
+.results-suburbs { margin-top:1.1em; border-top:1px solid var(--line); padding-top:1em; }
+@media (max-width: 450px) { .results-map .district-num { font-size:23px; } .results-map .count { font-size:26px; } .results-map .count-disc { r:18px; } }
